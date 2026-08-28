@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kshitiz Tamang Mkoktan</title>
+<meta name="description" content="Kshitiz Tamang Mkoktan — guitar, fishing, and left wing on the pitch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="wordmark">
+      <img src="logo.png" alt="" class="wordmark-mark">
+      <span>KSHITIZ</span>
+    </a>
+
+    <nav class="site-nav" id="siteNav">
+      <a href="#top" data-close>Home</a>
+      <a href="#about" data-close>About</a>
+      <a href="#hobbies" data-close>Hobbies</a>
+      <a href="#contact" data-close>Contact</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="emberCanvas" class="ember-canvas" aria-hidden="true"></canvas>
+
+    <div class="wrap hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Guitar &nbsp;/&nbsp; Fishing &nbsp;/&nbsp; Left Wing</p>
+        <h1 class="hero-name">
+          <span>KSHITIZ</span>
+          <span>TAMANG</span>
+          <span class="outline">MKOKTAN</span>
+        </h1>
+        <p class="hero-tagline">
+          Three strings of focus that don't touch a desk  chords worked out by ear,
+          mornings spent waiting on a still line, and ninety minutes a week spent
+          running the left flank.
+        </p>
+        <div class="hero-actions">
+          <a href="#hobbies" class="btn btn-primary">See what I'm into</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-portrait reveal">
+        <img src="images/portrait.png" alt="Portrait of Kshitiz Tamang Mkoktan">
+        <div class="portrait-frame"></div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about">
+    <div class="wrap about-inner">
+      <p class="section-kicker reveal">About</p>
+      <h2 class="about-headline reveal">
+        Off the clock, I'm chasing three completely different kinds of focus
+        one loud, one silent, one fast.
+      </h2>
+      <p class="about-body reveal">
+        None of it pays the bills and that's the point. Guitar teaches patience one
+        chord shape at a time, fishing teaches patience with no reward at all, and
+        football on the left wing burns off whatever patience the other two built up.
+        This page is a short record of all three.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ HOBBIES ============ -->
+  <section id="hobbies" class="hobbies">
+    <p class="section-kicker wrap reveal">What I do with my time</p>
+
+    <!-- GUITAR -->
+    <article class="hobby hobby--guitar">
+      <div class="wrap hobby-inner">
+        <div class="hobby-text reveal">
+          <span class="hobby-tag">Guitar</span>
+          <h3>Learning it one stubborn chord at a time.</h3>
+          <p>
+            Mostly self-taught, mostly by ear. mornings I've got twenty minutes to
+            spare go to scales I keep telling myself I've already learned, and
+            evenings go to whatever song is stuck in my head that week.
+          </p>
+        </div>
+        <div class="hobby-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 240 460" class="art-icon art-guitar">
+            <g class="float-group">
+              <!-- headstock -->
+              <path d="M99,18 L141,18 L135,60 L105,60 Z" class="icon-fill-line"></path>
+              <circle cx="97" cy="27" r="4"></circle>
+              <circle cx="97" cy="41" r="4"></circle>
+              <circle cx="97" cy="55" r="4"></circle>
+              <circle cx="143" cy="27" r="4"></circle>
+              <circle cx="143" cy="41" r="4"></circle>
+              <circle cx="143" cy="55" r="4"></circle>
+              <!-- neck -->
+              <rect x="111" y="60" width="18" height="142" class="icon-fill-line"></rect>
+              <line x1="111" y1="92" x2="129" y2="92" class="icon-fret"></line>
+              <line x1="111" y1="118" x2="129" y2="118" class="icon-fret"></line>
+              <line x1="111" y1="144" x2="129" y2="144" class="icon-fret"></line>
+              <line x1="111" y1="170" x2="129" y2="170" class="icon-fret"></line>
+              <!-- body -->
+              <path d="M120,202
+                       C78,202 52,228 52,262
+                       C52,286 62,301 78,311
+                       C58,326 48,352 48,382
+                       C48,422 80,447 120,447
+                       C160,447 192,422 192,382
+                       C192,352 182,326 162,311
+                       C178,301 188,286 188,262
+                       C188,228 162,202 120,202 Z"></path>
+              <circle cx="120" cy="347" r="24" class="icon-hole"></circle>
+              <line x1="94" y1="392" x2="146" y2="392" class="icon-fret"></line>
+              <!-- strings -->
+              <line x1="113.4" y1="60" x2="113.4" y2="392" class="icon-string"></line>
+              <line x1="116.8" y1="60" x2="116.8" y2="392" class="icon-string"></line>
+              <line x1="120.2" y1="60" x2="120.2" y2="392" class="icon-string"></line>
+              <line x1="123.6" y1="60" x2="123.6" y2="392" class="icon-string"></line>
+              <line x1="127" y1="60" x2="127" y2="392" class="icon-string"></line>
+              <ellipse cx="120" cy="452" rx="46" ry="6" class="icon-shadow"></ellipse>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </article>
+
+    <!-- FISHING -->
+    <article class="hobby hobby--fishing">
+      <div class="wrap hobby-inner hobby-inner--reverse">
+        <div class="hobby-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 320 460" class="art-icon art-fishing">
+            <g class="rod-group">
+              <!-- reel + handle -->
+              <circle cx="46" cy="398" r="16" class="icon-reel"></circle>
+              <rect x="24" y="404" width="30" height="10" rx="3" class="icon-fill-line"></rect>
+              <!-- rod -->
+              <path d="M46,398 Q150,300 270,52" class="icon-rod"></path>
+              <circle cx="118" cy="333" r="4" class="icon-guide"></circle>
+              <circle cx="176" cy="245" r="3.4" class="icon-guide"></circle>
+              <circle cx="222" cy="165" r="3" class="icon-guide"></circle>
+              <circle cx="254" cy="98" r="2.6" class="icon-guide"></circle>
+            </g>
+            <g class="line-group">
+              <path d="M270,52 C280,140 210,210 214,300" class="icon-fishline"></path>
+              <path d="M214,300 L206,316 L214,330 L222,316 Z" class="icon-lure"></path>
+              <path d="M214,330 Q220,342 212,350" class="icon-hook"></path>
+            </g>
+            <g class="ripple-group">
+              <ellipse cx="214" cy="352" rx="18" ry="4"></ellipse>
+              <ellipse cx="214" cy="352" rx="40" ry="8"></ellipse>
+              <ellipse cx="214" cy="352" rx="64" ry="12"></ellipse>
+            </g>
+          </svg>
+        </div>
+        <div class="hobby-text reveal">
+          <span class="hobby-tag">Fishing</span>
+          <h3>Still water, and nowhere else to be.</h3>
+          <p>
+            No podcast, no phone reception worth checking. Just a line in the water
+            and however long it takes for something to happen. Most days, nothing
+            does that's fine too.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- FOOTBALL -->
+    <article class="hobby hobby--football">
+      <div class="wrap hobby-inner">
+        <div class="hobby-text reveal">
+          <span class="hobby-tag">Football <em class="badge">LW</em></span>
+          <h3>Left wing. Give me the touchline and some space.</h3>
+          <p>
+            Weekend matches with the same group I've played with for years. I live
+            out wide on the left the game's about beating my full-back to the
+            byline and getting a cross in before the center-backs recover.
+          </p>
+        </div>
+        <div class="hobby-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 320 380" class="art-icon art-ball">
+            <g class="ball-float">
+              <g class="ball-spin">
+                <circle cx="160" cy="160" r="96" class="icon-ball-outline"></circle>
+                <polygon points="160,110 190,132 178,168 142,168 130,132" class="icon-ball-outline"></polygon>
+                <path d="M160,110 L160,64" class="icon-ball-outline"></path>
+                <path d="M190,132 L232,104" class="icon-ball-outline"></path>
+                <path d="M178,168 L204,210" class="icon-ball-outline"></path>
+                <path d="M142,168 L116,210" class="icon-ball-outline"></path>
+                <path d="M130,132 L88,104" class="icon-ball-outline"></path>
+                <path d="M160,64 Q196,66 210,96" class="icon-ball-outline icon-ball-thin"></path>
+                <path d="M232,104 Q252,132 244,164" class="icon-ball-outline icon-ball-thin"></path>
+                <path d="M204,210 Q176,232 144,224" class="icon-ball-outline icon-ball-thin"></path>
+                <path d="M116,210 Q90,192 82,160" class="icon-ball-outline icon-ball-thin"></path>
+                <path d="M88,104 Q100,72 132,64" class="icon-ball-outline icon-ball-thin"></path>
+              </g>
+              <ellipse cx="160" cy="330" rx="70" ry="12" class="icon-shadow ball-shadow"></ellipse>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <div class="wrap contact-inner">
+      <p class="section-kicker reveal">Get in touch</p>
+      <h2 class="reveal">Say hello, talk gear, <br> or just tell me where the fish are biting.</h2>
+      <a href="mailto:klyvoris@gmail.com" class="btn btn-primary reveal">klyvoris</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="logo.png" alt="" class="footer-mark">
+    <p>&copy; 2026 Kshitiz Tamang Mkoktan</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
